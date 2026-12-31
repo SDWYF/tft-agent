@@ -1,0 +1,13 @@
+*
+!*/
+!*.py
+!*.cs
+!*.ps1
+!*.cmd
+!README.md
+!LICENSE
+!.gitignore
+local/
+.env*
+__pycache__/
+.venv/
